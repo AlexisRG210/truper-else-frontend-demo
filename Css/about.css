@@ -1,0 +1,131 @@
+:root {
+    --dark-bg: #2d3537;
+    --card-bg: #353d40;
+    --truper-orange: #fd6908;
+    --white: #ffffff;
+    --gray-text: #b3b3b3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+/* Navbar (Mismo diseño corporativo) */
+header {
+    background-color: var(--truper-orange);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.brand-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-logo { height: 40px; border-radius: 4px; }
+.brand-else { font-size: 24px; font-weight: 700; color: var(--dark-bg); letter-spacing: 1px; }
+
+nav ul { display: flex; list-style: none; gap: 30px; }
+nav ul li a {
+    color: var(--dark-bg);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+nav ul li a:hover, nav ul li a.active { color: var(--white); }
+
+/* Contenedor Principal */
+.about-container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 5%;
+}
+
+.about-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-header h1 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.about-header .underline {
+    width: 60px;
+    height: 4px;
+    background-color: var(--truper-orange);
+    margin: 0 auto;
+}
+
+/* Sección de Contenido de Dos Columnas */
+.about-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.about-text { flex: 1; }
+.about-text h2 {
+    color: var(--truper-orange);
+    font-size: 22px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: var(--gray-text);
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.about-image-mock {
+    flex: 1;
+    height: 350px;
+    background-image: url('https://www.ferreabastoqro.com/wp-content/uploads/2019/09/img_home.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Rejilla de Valores Corporativos */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.value-card {
+    background-color: var(--card-bg);
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.value-card:hover { transform: translateY(-5px); }
+.value-card i { font-size: 36px; color: var(--truper-orange); margin-bottom: 15px; }
+.value-card h3 { font-size: 16px; text-transform: uppercase; margin-bottom: 10px; }
+.value-card p { font-size: 13px; color: var(--gray-text); line-height: 1.5; }
